@@ -57,6 +57,3 @@
 - Company WhatsApp: [+92 333 4916432](https://wa.me/923334916432)
 - Location: Khanewal, Punjab, Pakistan
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=zqdevelopers&theme=radical" alt="Zaheer Ul Islam GitHub stats" />
-</p>
