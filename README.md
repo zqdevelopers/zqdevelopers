@@ -1,42 +1,58 @@
-<h1 align="center">Hi 👋, I'm Zaheer ul Islam</h1>
-<h3 align="center">Full Stack Developer | Automation Expert | SaaS Builder</h3>
+<h1 align="center">Zaheer Ul Islam</h1>
+<h3 align="center">Founder, ZQ Developers — WhatsApp Automation, AI SaaS &amp; CRM Products</h3>
 
 <p align="center">
-  🚀 Founder of <b>ZQ Developers</b> – Building next-gen CRMs, ERPs, WhatsApp Automation & AI-Powered SaaS Tools.<br>
-  🧠 Passionate about clean code, smart workflows, and real-world problem solving.
+  I build production SaaS products for businesses: WhatsApp automation platforms,
+  AI chatbots, CRMs and point-of-sale systems — designed, built and shipped end to end.
+</p>
+
+<p align="center">
+  <a href="https://zqdevelopers.com">Website</a> ·
+  <a href="https://zaheerulislam.com">Personal site</a> ·
+  <a href="https://wa.me/923225473812">WhatsApp</a>
 </p>
 
 ---
 
-### 🛠️ Tech Stack & Specialties
+### Products I build and run
 
-- 🔧 **Languages & Frameworks:** PHP (Laravel), JavaScript (Node.js, React, Vue.js)
-- 🌐 **Backend & APIs:** REST, Webhooks, PostgreSQL, Firebase, Socket.IO
-- 📲 **WhatsApp Automation:** Baileys.js, SMPPKing API, PushFlow, ZQ WA CRM
-- 🤖 **AI & Automation:** OpenAI (ChatGPT/Gemini), Google Apps Script, GPT Bots
-- 📦 **SaaS & Systems:** ERP, CRM, SMM Panel, Lead Gen, Cold2Close Automation
+| Product | What it is |
+|---|---|
+| [Wachamp](https://wachamp.com) | WhatsApp automation &amp; AI chatbot platform for businesses |
+| [CRM Pro](https://crmpk.com) | WhatsApp CRM with team inbox, campaigns and automation |
+| [ApnaPOS Pro](https://apnapospro.com) | Point-of-sale &amp; inventory system for retail businesses |
+| [CodeList](https://codelist.top) | Ready-to-deploy Laravel SaaS products &amp; source code |
+| [ZQ Developers](https://zqdevelopers.com) | AI automation agency — custom SaaS, websites &amp; integrations |
 
----
+### Open source
 
-### 💼 Current Projects
+- **[waai-flow](https://github.com/zqdevelopers/waai-flow)** — Open-source WhatsApp AI automation platform with visual flows, agents, broadcasts and Baileys messaging.
+- **[gmscraper-pro](https://github.com/zqdevelopers/gmscraper-pro)** — Open-source Google Maps scraping desktop app (Electron + Playwright) with CSV/Excel export, no API key needed.
+- **[zq_baileys_helper](https://github.com/zqdevelopers/zq_baileys_helper)** — Helper for WhiskeySockets/Baileys to send WhatsApp interactive/native-flow buttons without core changes.
 
-- **ZQ WA CRM PRO** – Next-gen WhatsApp CRM with AI & Kanban Flow  
-- **SalesGenie AI – Cold2Close** – WhatsApp-based lead nurturing & follow-up system  
-- **WorkFlow360 (Arabic ERP)** – Project, task & approval management SaaS
+### Tech stack
 
----
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat&logo=vuedotjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![WhatsApp API](https://img.shields.io/badge/WhatsApp%20API-25D366?style=flat&logo=whatsapp&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
 
-### 📈 Let’s Connect
+- **Backend:** Laravel, PHP, Node.js, REST APIs, webhooks, queues
+- **Frontend & mobile:** Vue.js, React, Flutter (Android apps)
+- **Automation & AI:** WhatsApp Cloud API, Baileys, AI chatbots, workflow automation
+- **Data & infra:** MySQL, Redis, Linux VPS, Nginx
 
-- 🌍 Website: [zqdevelopers.com](https://zqdevelopers.com)
-- 💼 Business: ZQ Developers
-- 📱 WhatsApp: [+92 322 5473812](https://wa.me/923225473812)
-- 📩 Email: info@zqdevelopers.com
+### Connect
 
----
+- Website: [zqdevelopers.com](https://zqdevelopers.com)
+- Personal: [zaheerulislam.com](https://zaheerulislam.com)
+- WhatsApp: [+92 322 5473812](https://wa.me/923225473812)
+- Location: Khanewal, Punjab, Pakistan
 
 <p align="center">
-  💬 “Code it clean. Automate it smart. Deliver it fast.”  
-  <br><br>
-  <img src="https://github-readme-stats.vercel.app/api?username=zqdevelopers&show_icons=true&theme=radical" alt="Zaheer's GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=zqdevelopers&show_icons=true&theme=radical" alt="Zaheer Ul Islam GitHub stats" />
 </p>
