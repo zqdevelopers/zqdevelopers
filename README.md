@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://zqdevelopers.com">Website</a> ·
   <a href="https://zaheerulislam.com">Personal site</a> ·
-  <a href="https://wa.me/923225473812">WhatsApp</a>
+  <a href="https://wa.me/923334916432">WhatsApp</a>
 </p>
 
 ---
@@ -54,7 +54,7 @@
 
 - Website: [zqdevelopers.com](https://zqdevelopers.com)
 - Personal: [zaheerulislam.com](https://zaheerulislam.com)
-- WhatsApp: [+92 322 5473812](https://wa.me/923225473812)
+- Company WhatsApp: [+92 333 4916432](https://wa.me/923334916432)
 - Location: Khanewal, Punjab, Pakistan
 
 <p align="center">
