@@ -2,6 +2,10 @@
 <h3 align="center">Founder, ZQ Developers — WhatsApp Automation, AI SaaS &amp; CRM Products</h3>
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=3B82F6&center=true&vCenter=true&width=640&height=32&lines=I+build+WhatsApp+automation+platforms;AI+chatbots+%26+CRM+SaaS+products;Laravel+%C2%B7+Node.js+%C2%B7+Vue+%C2%B7+Flutter" alt="I build WhatsApp automation platforms, AI chatbots and CRM SaaS products with Laravel, Node.js, Vue and Flutter" />
+</p>
+
+<p align="center">
   I build production SaaS products for businesses: WhatsApp automation platforms,
   AI chatbots, CRMs and point-of-sale systems — designed, built and shipped end to end.
 </p>
